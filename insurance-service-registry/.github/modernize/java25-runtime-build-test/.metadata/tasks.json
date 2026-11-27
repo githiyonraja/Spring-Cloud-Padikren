@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Tasks template for the Java 25 runtime and build/test compatibility plan.",
+  "tasks": [
+    {
+      "id": "001-upgrade-java-runtime-to-25",
+      "type": "upgrade",
+      "description": "Upgrade this service registry from Java 17 to Java 25. Addresses assessment issue: \"Java Version is not the latest LTS\" (azure-java-version-02000, pom.xml:30).",
+      "reason": "The assessment report identifies Java 17 as behind the latest LTS; the project explicitly targets Java 25.",
+      "requirements": "Set Java 25 as the runtime and build/test target. Update directly relevant project configuration and developer documentation for Java 25. Preserve existing behavior, Spring Boot 4.1.2, Spring Cloud 2025.1.4, dependency versions, Eureka service name, standalone registry settings, and port 8761; do not broaden the work into framework, cloud-readiness, deployment, containerization, or insurance-policies changes. Verify the Maven Wrapper build and all existing tests under Java 25, and confirm the application starts with the existing registry behavior. Proceed without intermediate approval pauses.",
+      "successCriteria": {
+        "passBuild": "true",
+        "generateNewUnitTests": "false",
+        "passUnitTests": "true"
+      }
+    }
+  ],
+  "metadata": {
+    "planName": "java25-runtime-build-test",
+    "projectName": "insurance-service-registry",
+    "language": "java",
+    "createdAt": "2026-11-06T12:29:29+05:30",
+    "version": "1.0"
+  }
+}

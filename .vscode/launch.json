@@ -1,0 +1,66 @@
+ {
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "InsuranceClientApplication",
+            "request": "launch",
+            "mainClass": "com.springcloud.insurance_client.InsuranceClientApplication",
+            "projectName": "insurance-client"
+        },
+        {
+            "type": "java",
+            "name": "InsuranceConfigServerApplication",
+            "request": "launch",
+            "mainClass": "com.springcloud.insurance_config_server.InsuranceConfigServerApplication",
+            "projectName": "insurance-config-server"
+        },
+        {
+            "type": "java",
+            "name": "InsuranceProviderApplication",
+            "request": "launch",
+            "mainClass": "com.springcloud.insurance_provider.InsuranceProviderApplication",
+            "projectName": "insurance-provider"
+        },
+        {
+            "type": "java",
+            "name": "InsuranceServiceRegistryApplication",
+            "request": "launch",
+            "mainClass": "com.springcloud.insurance_service_registry.InsuranceServiceRegistryApplication",
+            "projectName": "insurance-service-registry"
+        },
+        {
+            "type": "java",
+            "name": "InsurancePoliciesApplication-8081",
+            "request": "launch",
+            "mainClass": "com.springcloud.insurance_policies.InsurancePoliciesApplication",
+            "projectName": "insurance-policies",
+            "vmArgs": "-Dserver.port=8081"
+        }
+        {
+            "type": "java",
+            "name": "InsurancePoliciesApplication-8082",
+            "request": "launch",
+            "mainClass": "com.springcloud.insurance_policies.InsurancePoliciesApplication",
+            "projectName": "insurance-policies",
+            "vmArgs": "-Dserver.port=8082"
+        },
+        {
+            "type": "java",
+            "name": "InsurancePoliciesApplication-8083",
+            "request": "launch",
+            "mainClass": "com.springcloud.insurance_policies.InsurancePoliciesApplication",
+            "projectName": "insurance-policies",
+            "vmArgs": "-Dserver.port=8083"
+        }
+    ]
+}

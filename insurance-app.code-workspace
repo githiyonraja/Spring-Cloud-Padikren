@@ -1,0 +1,32 @@
+{
+	"folders": [
+		{
+			"path": "insurance-service-registry"
+		},
+		{
+			"path": "api-gateway"
+		},
+		{
+			"path": "insurance-agent-registration"
+		},
+		{
+			"path": "insurance-client"
+		},
+		{
+			"path": "insurance-config-server"
+		},
+		{
+			"path": "insurance-feign-client"
+		},
+		{
+			"path": "insurance-policies"
+		},
+		{
+			"path": "insurance-provider"
+		}
+	],
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic",
+		"java.configuration.updateBuildConfiguration": "interactive"
+	}
+}
